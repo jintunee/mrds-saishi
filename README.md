@@ -1,3 +1,4 @@
+# [遇见你，是我这辈子最美的意外](https://mrsaishi.gitbook.io/mrsaishi-docs/)
 
 ### 1. 每日大赛官方入口 - 一站式快捷访问平台
 每日大赛官方入口: https://www.mrds-rk.cloud
